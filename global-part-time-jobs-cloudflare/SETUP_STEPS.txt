@@ -1,0 +1,26 @@
+GLOBAL PART-TIME JOBS — QUICK DEPLOYMENT
+
+This is the new Cloudflare version. Do not deploy the old bot.py / PostgreSQL version for this setup.
+
+A. GitHub
+1. Download and extract this ZIP.
+2. In your existing private GitHub repository, replace the old project files with these files.
+3. Commit the changes. Do not add any bot token or secret.
+
+B. Cloudflare
+1. Sign up at https://dash.cloudflare.com/sign-up (Free plan).
+2. Go to Workers & Pages > D1 SQL Database > Create database.
+3. Database name: global-part-time-jobs-db
+4. Open the database Console and paste/run migrations/0001_initial.sql.
+5. Go to Workers & Pages > Create > Worker and connect the GitHub repository (if prompted).
+6. In Worker settings, add D1 binding:
+   Variable name: DB
+   Database: global-part-time-jobs-db
+7. Add variables/secrets:
+   TELEGRAM_BOT_TOKEN = your BotFather token (Secret)
+   TELEGRAM_WEBHOOK_SECRET = a strong random string (Secret)
+   ADMIN_IDS = 8164597454 (Text)
+8. Deploy. Copy the Worker URL.
+9. Set Telegram webhook using the instructions in README.md.
+
+Do not send your token, webhook secret, or database credentials to anyone.
