@@ -5,5 +5,5 @@ compatibility_date = "2025-01-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "global-part-time-jobs-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "46b26c72-b8bd-4b16-bdce-b4587d992e2f"
 migrations_dir = "migrations"
