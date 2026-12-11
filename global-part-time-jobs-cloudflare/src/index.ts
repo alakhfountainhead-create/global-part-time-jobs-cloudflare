@@ -1,4 +1,4 @@
-}
+
 function isAdmin(env: Env, id: number) { return admins(env).has(String(id)); }
 function clean(s: string | undefined, max: number) { return (s || "").trim().slice(0, max); }
 function mainMenu() {
